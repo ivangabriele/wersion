@@ -390,12 +390,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ivangabriele/prettier-config@npm:3.2.0":
-  version: 3.2.0
-  resolution: "@ivangabriele/prettier-config@npm:3.2.0"
+"@ivangabriele/prettier-config@npm:5.0.1":
+  version: 5.0.1
+  resolution: "@ivangabriele/prettier-config@npm:5.0.1"
   peerDependencies:
-    prettier: ^3.0.0
-  checksum: 0da1ef485deb9e58896d016359533cf4861b40440e0927687d271a82fe342a50346097a44f0eed4ed5e97d9d44c1f1518443fe125dbb8f4f9572e7f6e60355ce
+    prettier: ^3
+  checksum: bb3b07ea8e2f5ea85bbf4f42dbc085089c012229bd4eb26ebaecc210c020215c6a03857c14d37d51a94e03280c66902190d612d08a1030c744aced9f39d9ce2c
   languageName: node
   linkType: hard
 
@@ -9383,7 +9383,7 @@ __metadata:
     "@commitlint/config-conventional": 18.6.2
     "@ivangabriele/commitlint-config": 1.1.0
     "@ivangabriele/eslint-config-typescript-base": 7.1.1
-    "@ivangabriele/prettier-config": 3.2.0
+    "@ivangabriele/prettier-config": 5.0.1
     "@ivangabriele/semantic-release-config-base": 3.0.3
     "@ivangabriele/tsconfig-node": 1.2.2
     "@rollup/plugin-commonjs": 25.0.7
